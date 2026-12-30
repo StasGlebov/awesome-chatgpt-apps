@@ -166,6 +166,7 @@ This list is maintained weekly. To contribute, see [CONTRIBUTING.md](CONTRIBUTIN
 - [MotherDuck](https://motherduck.com) - Get answers from your data. *Use case: Serverless DuckDB queries for fast analytical workloads.*
 - [MSCI](https://www.msci.com) - Investment data and analytics. *Use case: Pull index and ESG data for institutional portfolio research.*
 - [Omni Analytics](https://chatgpt.com/apps/omni-analytics) - Data answers from your sources. *Use case: Ask trusted, source-linked questions across BI tools and warehouses.*
+- [OpenApps: AI App Rankings](https://theopenapps.com) - Charts, launches and featuring across AI assistant app stores. *Use case: Checking where an app ranks in ChatGPT's Popular list this week and what moved.*
 - [Particl Market Research](https://particl.com) - E-commerce competitor intelligence. *Use case: Pull DTC sales velocity, promotions, and assortment data on retail competitors.*
 - [Pattern Intelligence](https://pattern.com) - Ecommerce AI. Always on. *Use case: AI-driven ecommerce intelligence and marketplace analytics.*
 - [Pendo](https://www.pendo.io) - For product analytics. *Use case: Product usage analytics, in-app guidance, and feature adoption.*
